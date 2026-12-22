@@ -9,7 +9,7 @@ dependencies = [
     "dotenv>=0.9.9",
     "fastapi>=0.165.2",
     "python-dotenv>=1.2.4",
-    "python-multipart>=0.0.34",
+    "python-multipart>=0.0.37",
     "requests>=2.34.2",
     "uvicorn>=0.55.0",
 ]
